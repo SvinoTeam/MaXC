@@ -1,4 +1,3 @@
-# MaXC
 Welcome to mcc -- (MaXC, MaXOS C Compiler)
 
 -- BRIEF INFORMATION
@@ -8,13 +7,13 @@ Compiler has own opcode-table, also work as userspace program!
 
 -- How to build MaXC
 i. If you want compile MaXC, first what you need, clone MaXOS:
-```bash
+
 git clone https://github.com/SvinoTeam/MaXOS
-```
+
 ii. After, clone (WARNING: recommended in `~` dir) MaXC:
-```bash
+
 git clone https://github.com/SvinoTeam/MaXC
-``` 
+
 iii. Build MaXC (in MaXC-root directory run `make`)
 iv. Clone `*.max` file of MaXC -> (for example, 'MaXOS' is root directory) 
 MaXOS/initramfs/bin/
